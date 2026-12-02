@@ -1,1 +1,1 @@
-# Dish-Picker-THWS
+# Automated smart petri dish processing
